@@ -1,0 +1,14 @@
+﻿node.exe : npm warn config init.author.name Use `--init-author-name` instead.
+At line:1 char:1
++ & "C:\Program Files\nodejs/node.exe" "C:\Program Files\nodejs/node_mo ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (npm warn config...-name` instead. 
+   :String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+
+> codechat@1.0.0 build
+> vite build
+
+'vite' is not recognized as an internal or external command,
+operable program or batch file.

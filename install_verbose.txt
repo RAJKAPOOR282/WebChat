@@ -1,0 +1,492 @@
+﻿node.exe : npm verbose cli C:\Program Files\nodejs\node.exe C:\Program 
+Files\nodejs\node_modules\npm\bin\npm-cli.js
+At line:1 char:1
++ & "C:\Program Files\nodejs/node.exe" "C:\Program Files\nodejs/node_mo ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (npm verbose cli...\bin\npm-cli.js 
+   :String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+npm info using npm@10.9.3
+npm info using node@v22.19.0
+npm warn config init.author.name Use `--init-author-name` instead.
+npm verbose title npm install
+npm verbose argv "install" "--loglevel" "verbose"
+npm verbose logfile logs-max:10 
+dir:C:\Users\rneel\AppData\Local\npm-cache\_logs\2026-06-23T17_00_16_501Z-
+npm verbose logfile C:\Users\rneel\AppData\Local\npm-cache\_logs\2026-06-23T17_
+00_16_501Z-debug-0.log
+npm http cache https://registry.npmjs.org/firebase 66ms (cache hit)
+npm http cache https://registry.npmjs.org/react 17ms (cache hit)
+npm http cache https://registry.npmjs.org/react-dom 24ms (cache hit)
+npm http cache https://registry.npmjs.org/react-hot-toast 5ms (cache hit)
+npm http cache https://registry.npmjs.org/react-icons 6ms (cache hit)
+npm http cache https://registry.npmjs.org/react-router-dom 8ms (cache hit)
+npm http cache https://registry.npmjs.org/@vitejs%2fplugin-react 7ms (cache 
+hit)
+npm http cache https://registry.npmjs.org/vite 67ms (cache hit)
+npm http cache https://registry.npmjs.org/@types%2fnode 26ms (cache hit)
+npm http cache https://registry.npmjs.org/less 4ms (cache hit)
+npm http cache https://registry.npmjs.org/lightningcss 6ms (cache hit)
+npm http cache https://registry.npmjs.org/sass 5ms (cache hit)
+npm http cache https://registry.npmjs.org/sass-embedded 6ms (cache hit)
+npm http cache https://registry.npmjs.org/stylus 4ms (cache hit)
+npm http cache https://registry.npmjs.org/sugarss 3ms (cache hit)
+npm http cache https://registry.npmjs.org/postcss 6ms (cache hit)
+npm http cache https://registry.npmjs.org/terser 4ms (cache hit)
+npm http cache https://registry.npmjs.org/autoprefixer 10ms (cache hit)
+npm http cache https://registry.npmjs.org/tailwindcss 25ms (cache hit)
+npm http cache 
+https://registry.npmjs.org/@babel%2fplugin-transform-react-jsx-source 17ms 
+(cache hit)
+npm http cache 
+https://registry.npmjs.org/@babel%2fplugin-transform-react-jsx-self 24ms 
+(cache hit)
+npm http cache https://registry.npmjs.org/@types%2fbabel__core 27ms (cache hit)
+npm http cache https://registry.npmjs.org/@babel%2fcore 29ms (cache hit)
+npm http cache https://registry.npmjs.org/fsevents 32ms (cache hit)
+npm http cache https://registry.npmjs.org/react-refresh 44ms (cache hit)
+npm http cache https://registry.npmjs.org/esbuild 77ms (cache hit)
+npm http cache https://registry.npmjs.org/rollup 91ms (cache hit)
+npm http cache https://registry.npmjs.org/@rolldown%2fpluginutils 132ms (cache 
+hit)
+npm http cache https://registry.npmjs.org/browserslist 133ms (cache hit)
+npm http cache https://registry.npmjs.org/caniuse-lite 139ms (cache hit)
+npm http cache https://registry.npmjs.org/picocolors 145ms (cache hit)
+npm http cache https://registry.npmjs.org/nanoid 140ms (cache hit)
+npm http cache https://registry.npmjs.org/fraction.js 155ms (cache hit)
+npm http cache https://registry.npmjs.org/postcss-value-parser 157ms (cache 
+hit)
+npm http cache https://registry.npmjs.org/picocolors 155ms (cache hit)
+npm http cache https://registry.npmjs.org/@firebase%2fapp 148ms (cache hit)
+npm http cache https://registry.npmjs.org/@firebase%2fauth 172ms (cache hit)
+npm http cache https://registry.npmjs.org/@firebase%2futil 272ms (cache hit)
+npm http cache https://registry.npmjs.org/source-map-js 376ms (cache hit)
+npm http cache https://registry.npmjs.org/@firebase%2fapp-types 305ms (cache 
+hit)
+npm http cache https://registry.npmjs.org/@firebase%2fstorage 422ms (cache hit)
+npm http cache https://registry.npmjs.org/@firebase%2fdatabase 488ms (cache 
+hit)
+npm http cache https://registry.npmjs.org/@firebase%2fanalytics 539ms (cache 
+hit)
+npm http cache https://registry.npmjs.org/@firebase%2fapp-check 597ms (cache 
+hit)
+npm http cache https://registry.npmjs.org/@firebase%2fauth-compat 351ms (cache 
+hit)
+npm http cache https://registry.npmjs.org/@firebase%2ffunctions 638ms (cache 
+hit)
+npm http cache https://registry.npmjs.org/@firebase%2fmessaging 638ms (cache 
+hit)
+npm http cache https://registry.npmjs.org/@firebase%2fperformance 528ms (cache 
+hit)
+npm http cache https://registry.npmjs.org/@firebase%2ffirestore 883ms (cache 
+hit)
+npm http cache https://registry.npmjs.org/@firebase%2fapp-compat 776ms (cache 
+hit)
+npm http cache https://registry.npmjs.org/@firebase%2fdata-connect 669ms 
+(cache hit)
+npm http cache https://registry.npmjs.org/@firebase%2fstorage-compat 474ms 
+(cache hit)
+npm http cache https://registry.npmjs.org/@firebase%2fdatabase-compat 471ms 
+(cache hit)
+npm http cache https://registry.npmjs.org/@firebase%2fapp-check-compat 392ms 
+(cache hit)
+npm http cache https://registry.npmjs.org/@firebase%2fremote-config 632ms 
+(cache hit)
+npm http cache https://registry.npmjs.org/@firebase%2fanalytics-compat 540ms 
+(cache hit)
+npm http cache https://registry.npmjs.org/@firebase%2finstallations 793ms 
+(cache hit)
+npm http cache https://registry.npmjs.org/@firebase%2ffunctions-compat 434ms 
+(cache hit)
+npm http cache https://registry.npmjs.org/@firebase%2fmessaging-compat 351ms 
+(cache hit)
+npm http cache https://registry.npmjs.org/@firebase%2ffirestore-compat 558ms 
+(cache hit)
+npm http cache https://registry.npmjs.org/@firebase%2fvertexai-preview 371ms 
+(cache hit)
+npm http cache https://registry.npmjs.org/loose-envify 258ms (cache hit)
+npm http cache https://registry.npmjs.org/@firebase%2fremote-config-compat 
+296ms (cache hit)
+npm http cache https://registry.npmjs.org/@firebase%2finstallations-compat 
+359ms (cache hit)
+npm http cache https://registry.npmjs.org/csstype 170ms (cache hit)
+npm http cache https://registry.npmjs.org/goober 149ms (cache hit)
+npm http cache https://registry.npmjs.org/@firebase%2fperformance-compat 431ms 
+(cache hit)
+npm http cache https://registry.npmjs.org/scheduler 321ms (cache hit)
+npm http cache https://registry.npmjs.org/react-router 212ms (cache hit)
+npm http cache https://registry.npmjs.org/@remix-run%2frouter 195ms (cache hit)
+npm http cache https://registry.npmjs.org/loose-envify 360ms (cache hit)
+npm http cache https://registry.npmjs.org/arg 194ms (cache hit)
+npm http cache https://registry.npmjs.org/is-glob 133ms (cache hit)
+npm http cache https://registry.npmjs.org/dlv 194ms (cache hit)
+npm http cache https://registry.npmjs.org/resolve 129ms (cache hit)
+npm http cache https://registry.npmjs.org/jiti 164ms (cache hit)
+npm http cache https://registry.npmjs.org/sucrase 127ms (cache hit)
+npm http cache https://registry.npmjs.org/fast-glob 58ms (cache hit)
+npm http cache https://registry.npmjs.org/didyoumean 39ms (cache hit)
+npm http cache https://registry.npmjs.org/chokidar 112ms (cache hit)
+npm http cache https://registry.npmjs.org/micromatch 43ms (cache hit)
+npm http cache https://registry.npmjs.org/lilconfig 50ms (cache hit)
+npm http cache https://registry.npmjs.org/postcss-js 45ms (cache hit)
+npm http cache https://registry.npmjs.org/postcss-nested 26ms (cache hit)
+npm http cache https://registry.npmjs.org/normalize-path 36ms (cache hit)
+npm http cache https://registry.npmjs.org/glob-parent 42ms (cache hit)
+npm http cache https://registry.npmjs.org/object-hash 42ms (cache hit)
+npm http cache https://registry.npmjs.org/@alloc%2fquick-lru 28ms (cache hit)
+npm http cache https://registry.npmjs.org/postcss-load-config 24ms (cache hit)
+npm http cache https://registry.npmjs.org/postcss-import 39ms (cache hit)
+npm http cache https://registry.npmjs.org/postcss-selector-parser 24ms (cache 
+hit)
+npm http cache https://registry.npmjs.org/gensync 16ms (cache hit)
+npm http cache https://registry.npmjs.org/json5 17ms (cache hit)
+npm http cache https://registry.npmjs.org/@babel%2ftypes 18ms (cache hit)
+npm http cache https://registry.npmjs.org/@babel%2fparser 23ms (cache hit)
+npm http cache https://registry.npmjs.org/debug 30ms (cache hit)
+npm http cache https://registry.npmjs.org/@babel%2fcode-frame 32ms (cache hit)
+npm http cache https://registry.npmjs.org/@babel%2fhelpers 34ms (cache hit)
+npm http cache https://registry.npmjs.org/semver 40ms (cache hit)
+npm http cache https://registry.npmjs.org/@babel%2ftraverse 42ms (cache hit)
+npm http cache https://registry.npmjs.org/@babel%2fgenerator 46ms (cache hit)
+npm http cache https://registry.npmjs.org/@babel%2ftemplate 54ms (cache hit)
+npm http cache https://registry.npmjs.org/@jridgewell%2fremapping 50ms (cache 
+hit)
+npm http cache https://registry.npmjs.org/@types%2fbabel__template 30ms (cache 
+hit)
+npm http cache https://registry.npmjs.org/@babel%2fhelper-plugin-utils 37ms 
+(cache hit)
+npm http cache https://registry.npmjs.org/@babel%2fhelper-module-transforms 
+51ms (cache hit)
+npm http cache https://registry.npmjs.org/convert-source-map 58ms (cache hit)
+npm http cache https://registry.npmjs.org/@babel%2fhelper-plugin-utils 44ms 
+(cache hit)
+npm http cache https://registry.npmjs.org/@babel%2fhelper-compilation-targets 
+48ms (cache hit)
+npm http cache https://registry.npmjs.org/@types%2fbabel__traverse 37ms (cache 
+hit)
+npm http cache https://registry.npmjs.org/@types%2fbabel__generator 34ms 
+(cache hit)
+npm http cache https://registry.npmjs.org/jsesc 16ms (cache hit)
+npm http cache https://registry.npmjs.org/@babel%2fhelper-module-imports 17ms 
+(cache hit)
+npm http cache https://registry.npmjs.org/@jridgewell%2ftrace-mapping 20ms 
+(cache hit)
+npm http cache https://registry.npmjs.org/@jridgewell%2fgen-mapping 22ms 
+(cache hit)
+npm http cache https://registry.npmjs.org/@babel%2fhelper-validator-option 
+23ms (cache hit)
+npm http cache https://registry.npmjs.org/@babel%2fhelper-validator-identifier 
+25ms (cache hit)
+npm http cache https://registry.npmjs.org/js-tokens 27ms (cache hit)
+npm http cache https://registry.npmjs.org/lru-cache 27ms (cache hit)
+npm http cache https://registry.npmjs.org/@babel%2fcompat-data 30ms (cache hit)
+npm http cache https://registry.npmjs.org/@babel%2fhelper-validator-identifier 
+31ms (cache hit)
+npm http cache https://registry.npmjs.org/@babel%2fhelper-globals 32ms (cache 
+hit)
+npm http cache https://registry.npmjs.org/@babel%2fhelper-string-parser 23ms 
+(cache hit)
+npm http cache https://registry.npmjs.org/ms 18ms (cache hit)
+npm http cache https://registry.npmjs.org/@babel%2fhelper-validator-identifier 
+23ms (cache hit)
+npm http cache https://registry.npmjs.org/@jridgewell%2fgen-mapping 23ms 
+(cache hit)
+npm http cache https://registry.npmjs.org/@jridgewell%2fsourcemap-codec 5ms 
+(cache hit)
+npm http cache https://registry.npmjs.org/@jridgewell%2fsourcemap-codec 6ms 
+(cache hit)
+npm http cache https://registry.npmjs.org/@jridgewell%2fresolve-uri 7ms (cache 
+hit)
+npm http cache https://registry.npmjs.org/update-browserslist-db 11ms (cache 
+hit)
+npm http cache https://registry.npmjs.org/electron-to-chromium 20ms (cache hit)
+npm http cache https://registry.npmjs.org/node-releases 39ms (cache hit)
+npm http cache https://registry.npmjs.org/caniuse-lite 43ms (cache hit)
+npm http cache https://registry.npmjs.org/yallist 50ms (cache hit)
+npm http cache https://registry.npmjs.org/baseline-browser-mapping 54ms (cache 
+hit)
+npm http cache https://registry.npmjs.org/escalade 5ms (cache hit)
+npm http cache 
+https://registry.npmjs.org/@react-native-async-storage%2fasync-storage 3ms 
+(cache hit)
+npm http cache https://registry.npmjs.org/react-native 27ms (cache hit)
+npm http cache https://registry.npmjs.org/@react-native%2fjest-preset 5ms 
+(cache hit)
+npm http cache https://registry.npmjs.org/react 16ms (cache hit)
+npm http cache https://registry.npmjs.org/@types%2freact 8ms (cache hit)
+npm http cache https://registry.npmjs.org/tslib 15ms (cache hit)
+npm http cache https://registry.npmjs.org/tslib 23ms (cache hit)
+npm http cache https://registry.npmjs.org/@firebase%2fanalytics-types 29ms 
+(cache hit)
+npm http cache https://registry.npmjs.org/@firebase%2fcomponent 63ms (cache 
+hit)
+npm http cache https://registry.npmjs.org/@firebase%2flogger 116ms (cache hit)
+npm http cache https://registry.npmjs.org/tslib 182ms (cache hit)
+npm http cache https://registry.npmjs.org/@firebase%2fcomponent 196ms (cache 
+hit)
+npm http cache https://registry.npmjs.org/idb 226ms (cache hit)
+npm http cache https://registry.npmjs.org/@firebase%2fcomponent 246ms (cache 
+hit)
+npm http cache https://registry.npmjs.org/@firebase%2flogger 291ms (cache hit)
+npm http cache https://registry.npmjs.org/tslib 335ms (cache hit)
+npm http cache https://registry.npmjs.org/undici 182ms (cache hit)
+npm http cache https://registry.npmjs.org/@firebase%2flogger 293ms (cache hit)
+npm http cache https://registry.npmjs.org/@firebase%2fcomponent 451ms (cache 
+hit)
+npm http cache https://registry.npmjs.org/@firebase%2flogger 498ms (cache hit)
+npm http cache https://registry.npmjs.org/@firebase%2fapp-check-types 386ms 
+(cache hit)
+npm http cache https://registry.npmjs.org/faye-websocket 245ms (cache hit)
+npm http cache https://registry.npmjs.org/undici 362ms (cache hit)
+npm http cache https://registry.npmjs.org/@firebase%2fauth-interop-types 326ms 
+(cache hit)
+npm http cache https://registry.npmjs.org/@firebase%2fauth-types 403ms (cache 
+hit)
+npm http cache https://registry.npmjs.org/@firebase%2fauth-interop-types 339ms 
+(cache hit)
+npm http cache https://registry.npmjs.org/@firebase%2flogger 659ms (cache hit)
+npm http cache https://registry.npmjs.org/@grpc%2fgrpc-js 290ms (cache hit)
+npm http cache https://registry.npmjs.org/@grpc%2fproto-loader 236ms (cache 
+hit)
+npm http cache https://registry.npmjs.org/@firebase%2fapp-check-interop-types 
+429ms (cache hit)
+npm http cache https://registry.npmjs.org/@firebase%2fdatabase-types 369ms 
+(cache hit)
+npm http cache https://registry.npmjs.org/@firebase%2ffirestore-types 291ms 
+(cache hit)
+npm http cache https://registry.npmjs.org/@firebase%2fwebchannel-wrapper 336ms 
+(cache hit)
+npm http cache https://registry.npmjs.org/@firebase%2fmessaging-interop-types 
+303ms (cache hit)
+npm http cache https://registry.npmjs.org/@firebase%2fapp-check-interop-types 
+376ms (cache hit)
+npm http cache https://registry.npmjs.org/@firebase%2fauth-interop-types 425ms 
+(cache hit)
+npm http cache https://registry.npmjs.org/@firebase%2ffunctions-types 362ms 
+(cache hit)
+npm http cache https://registry.npmjs.org/@firebase%2finstallations-types 
+315ms (cache hit)
+npm http cache https://registry.npmjs.org/@firebase%2fmessaging-interop-types 
+335ms (cache hit)
+npm http cache https://registry.npmjs.org/@firebase%2fperformance-types 352ms 
+(cache hit)
+npm http cache https://registry.npmjs.org/@firebase%2fstorage-types 334ms 
+(cache hit)
+npm http cache https://registry.npmjs.org/@firebase%2fremote-config-types 
+432ms (cache hit)
+npm http cache https://registry.npmjs.org/@firebase%2fapp 30ms (cache hit)
+npm http cache https://registry.npmjs.org/@firebase%2fapp-types 22ms (cache 
+hit)
+npm http cache https://registry.npmjs.org/websocket-driver 4ms (cache hit)
+npm http cache https://registry.npmjs.org/yargs 16ms (cache hit)
+npm http cache https://registry.npmjs.org/lodash.camelcase 21ms (cache hit)
+npm http cache https://registry.npmjs.org/@types%2fnode 35ms (cache hit)
+npm http cache https://registry.npmjs.org/long 136ms (cache hit)
+npm http cache https://registry.npmjs.org/protobufjs 141ms (cache hit)
+npm http cache https://registry.npmjs.org/undici-types 8ms (cache hit)
+npm http cache https://registry.npmjs.org/@protobufjs%2fpath 15ms (cache hit)
+npm http cache https://registry.npmjs.org/@protobufjs%2fbase64 16ms (cache hit)
+npm http cache https://registry.npmjs.org/@protobufjs%2futf8 17ms (cache hit)
+npm http cache https://registry.npmjs.org/@protobufjs%2fpool 18ms (cache hit)
+npm http cache https://registry.npmjs.org/@protobufjs%2ffetch 19ms (cache hit)
+npm http cache https://registry.npmjs.org/@protobufjs%2fcodegen 18ms (cache 
+hit)
+npm http cache https://registry.npmjs.org/@protobufjs%2feventemitter 19ms 
+(cache hit)
+npm http cache https://registry.npmjs.org/@protobufjs%2ffloat 20ms (cache hit)
+npm http cache https://registry.npmjs.org/@protobufjs%2faspromise 19ms (cache 
+hit)
+npm http cache https://registry.npmjs.org/cliui 20ms (cache hit)
+npm http cache https://registry.npmjs.org/get-caller-file 20ms (cache hit)
+npm http cache https://registry.npmjs.org/string-width 13ms (cache hit)
+npm http cache https://registry.npmjs.org/yargs-parser 13ms (cache hit)
+npm http cache https://registry.npmjs.org/require-directory 17ms (cache hit)
+npm http cache https://registry.npmjs.org/y18n 16ms (cache hit)
+npm http cache https://registry.npmjs.org/safe-buffer 8ms (cache hit)
+npm http cache https://registry.npmjs.org/http-parser-js 9ms (cache hit)
+npm http cache https://registry.npmjs.org/websocket-extensions 8ms (cache hit)
+npm http cache https://registry.npmjs.org/react 17ms (cache hit)
+npm http cache https://registry.npmjs.org/tsx 10ms (cache hit)
+npm http cache https://registry.npmjs.org/yaml 4ms (cache hit)
+npm http cache https://registry.npmjs.org/@nodelib%2ffs.walk 15ms (cache hit)
+npm http cache https://registry.npmjs.org/readdirp 17ms (cache hit)
+npm http cache https://registry.npmjs.org/@nodelib%2ffs.stat 18ms (cache hit)
+npm http cache https://registry.npmjs.org/anymatch 20ms (cache hit)
+npm http cache https://registry.npmjs.org/picomatch 18ms (cache hit)
+npm http cache https://registry.npmjs.org/is-extglob 20ms (cache hit)
+npm http cache https://registry.npmjs.org/is-binary-path 23ms (cache hit)
+npm http cache https://registry.npmjs.org/read-cache 20ms (cache hit)
+npm http cache https://registry.npmjs.org/braces 24ms (cache hit)
+npm http cache https://registry.npmjs.org/merge2 24ms (cache hit)
+npm http cache https://registry.npmjs.org/braces 25ms (cache hit)
+npm http cache https://registry.npmjs.org/cssesc 21ms (cache hit)
+npm http cache https://registry.npmjs.org/camelcase-css 24ms (cache hit)
+npm http cache https://registry.npmjs.org/util-deprecate 22ms (cache hit)
+npm http cache https://registry.npmjs.org/es-errors 22ms (cache hit)
+npm http cache https://registry.npmjs.org/supports-preserve-symlinks-flag 20ms 
+(cache hit)
+npm http cache https://registry.npmjs.org/path-parse 21ms (cache hit)
+npm http cache https://registry.npmjs.org/commander 20ms (cache hit)
+npm http cache https://registry.npmjs.org/mz 21ms (cache hit)
+npm http cache https://registry.npmjs.org/lines-and-columns 24ms (cache hit)
+npm http cache https://registry.npmjs.org/is-core-module 28ms (cache hit)
+npm http cache https://registry.npmjs.org/pirates 24ms (cache hit)
+npm http cache https://registry.npmjs.org/tinyglobby 17ms (cache hit)
+npm http cache https://registry.npmjs.org/ts-interface-checker 17ms (cache hit)
+npm http cache https://registry.npmjs.org/fill-range 5ms (cache hit)
+npm http cache https://registry.npmjs.org/binary-extensions 5ms (cache hit)
+npm http cache https://registry.npmjs.org/to-regex-range 3ms (cache hit)
+npm http cache https://registry.npmjs.org/fastq 5ms (cache hit)
+npm http cache https://registry.npmjs.org/@nodelib%2ffs.scandir 6ms (cache hit)
+npm http cache https://registry.npmjs.org/reusify 4ms (cache hit)
+npm http cache https://registry.npmjs.org/run-parallel 4ms (cache hit)
+npm http cache https://registry.npmjs.org/queue-microtask 5ms (cache hit)
+npm http cache https://registry.npmjs.org/is-number 3ms (cache hit)
+npm http cache https://registry.npmjs.org/pify 3ms (cache hit)
+npm http cache https://registry.npmjs.org/hasown 5ms (cache hit)
+npm http cache https://registry.npmjs.org/function-bind 3ms (cache hit)
+npm http cache https://registry.npmjs.org/thenify-all 7ms (cache hit)
+npm http cache https://registry.npmjs.org/object-assign 7ms (cache hit)
+npm http cache https://registry.npmjs.org/any-promise 8ms (cache hit)
+npm http cache https://registry.npmjs.org/fdir 9ms (cache hit)
+npm http cache https://registry.npmjs.org/thenify 5ms (cache hit)
+npm http cache https://registry.npmjs.org/@esbuild%2fwin32-x64 14ms (cache hit)
+npm http cache https://registry.npmjs.org/@esbuild%2flinux-x64 16ms (cache hit)
+npm http cache https://registry.npmjs.org/@esbuild%2faix-ppc64 17ms (cache hit)
+npm http cache https://registry.npmjs.org/@esbuild%2flinux-arm 19ms (cache hit)
+npm http cache https://registry.npmjs.org/@esbuild%2flinux-ia32 19ms (cache 
+hit)
+npm http cache https://registry.npmjs.org/@esbuild%2fsunos-x64 22ms (cache hit)
+npm http cache https://registry.npmjs.org/@esbuild%2fandroid-x64 23ms (cache 
+hit)
+npm http cache https://registry.npmjs.org/@esbuild%2fandroid-arm 25ms (cache 
+hit)
+npm http cache https://registry.npmjs.org/@esbuild%2fnetbsd-x64 27ms (cache 
+hit)
+npm http cache https://registry.npmjs.org/@esbuild%2fdarwin-x64 30ms (cache 
+hit)
+npm http cache https://registry.npmjs.org/@esbuild%2fwin32-ia32 30ms (cache 
+hit)
+npm http cache https://registry.npmjs.org/@esbuild%2flinux-ppc64 26ms (cache 
+hit)
+npm http cache https://registry.npmjs.org/@esbuild%2ffreebsd-x64 31ms (cache 
+hit)
+npm http cache https://registry.npmjs.org/@esbuild%2flinux-arm64 31ms (cache 
+hit)
+npm http cache https://registry.npmjs.org/@esbuild%2flinux-s390x 30ms (cache 
+hit)
+npm http cache https://registry.npmjs.org/@esbuild%2fopenbsd-x64 30ms (cache 
+hit)
+npm http cache https://registry.npmjs.org/@esbuild%2fwin32-arm64 30ms (cache 
+hit)
+npm http cache https://registry.npmjs.org/@esbuild%2fandroid-arm64 27ms (cache 
+hit)
+npm http cache https://registry.npmjs.org/@esbuild%2fdarwin-arm64 30ms (cache 
+hit)
+npm http cache https://registry.npmjs.org/@esbuild%2ffreebsd-arm64 29ms (cache 
+hit)
+npm http cache https://registry.npmjs.org/@esbuild%2flinux-loong64 29ms (cache 
+hit)
+npm http cache https://registry.npmjs.org/@esbuild%2flinux-riscv64 30ms (cache 
+hit)
+npm http cache https://registry.npmjs.org/@esbuild%2flinux-mips64el 27ms 
+(cache hit)
+npm http cache https://registry.npmjs.org/@rollup%2frollup-android-arm64 25ms 
+(cache hit)
+npm http cache https://registry.npmjs.org/@rollup%2frollup-win32-arm64-msvc 
+26ms (cache hit)
+npm http cache https://registry.npmjs.org/@types%2festree 33ms (cache hit)
+npm http cache https://registry.npmjs.org/@rollup%2frollup-darwin-arm64 33ms 
+(cache hit)
+npm http cache https://registry.npmjs.org/@rollup%2frollup-freebsd-arm64 33ms 
+(cache hit)
+npm http cache https://registry.npmjs.org/@rollup%2frollup-linux-arm64-gnu 
+34ms (cache hit)
+npm http cache https://registry.npmjs.org/@rollup%2frollup-linux-arm64-musl 
+36ms (cache hit)
+npm http cache https://registry.npmjs.org/@rollup%2frollup-android-arm-eabi 
+35ms (cache hit)
+npm http cache https://registry.npmjs.org/@rollup%2frollup-linux-arm-gnueabihf 
+36ms (cache hit)
+npm http cache 
+https://registry.npmjs.org/@rollup%2frollup-linux-arm-musleabihf 37ms (cache 
+hit)
+npm http cache https://registry.npmjs.org/@rollup%2frollup-win32-ia32-msvc 
+37ms (cache hit)
+npm http cache https://registry.npmjs.org/@rollup%2frollup-linux-loong64-gnu 
+36ms (cache hit)
+npm http cache https://registry.npmjs.org/@rollup%2frollup-linux-riscv64-gnu 
+34ms (cache hit)
+npm http cache https://registry.npmjs.org/@rollup%2frollup-linux-loong64-musl 
+37ms (cache hit)
+npm http cache https://registry.npmjs.org/@rollup%2frollup-linux-riscv64-musl 
+35ms (cache hit)
+npm http cache https://registry.npmjs.org/@rollup%2frollup-linux-ppc64-musl 
+27ms (cache hit)
+npm http cache https://registry.npmjs.org/@rollup%2frollup-linux-ppc64-gnu 
+32ms (cache hit)
+npm http cache https://registry.npmjs.org/@rollup%2frollup-linux-s390x-gnu 
+31ms (cache hit)
+npm http cache https://registry.npmjs.org/@rollup%2frollup-darwin-x64 30ms 
+(cache hit)
+npm http cache https://registry.npmjs.org/@rollup%2frollup-win32-x64-gnu 29ms 
+(cache hit)
+npm http cache https://registry.npmjs.org/@rollup%2frollup-win32-x64-msvc 29ms 
+(cache hit)
+npm http cache https://registry.npmjs.org/@rollup%2frollup-freebsd-x64 25ms 
+(cache hit)
+npm http cache https://registry.npmjs.org/@rollup%2frollup-linux-x64-gnu 26ms 
+(cache hit)
+npm http cache https://registry.npmjs.org/@rollup%2frollup-linux-x64-musl 27ms 
+(cache hit)
+npm http cache https://registry.npmjs.org/@rollup%2frollup-openbsd-x64 27ms 
+(cache hit)
+npm http cache https://registry.npmjs.org/@rollup%2frollup-openharmony-arm64 
+27ms (cache hit)
+npm http cache https://registry.npmjs.org/wrap-ansi 8ms (cache hit)
+npm http cache https://registry.npmjs.org/is-fullwidth-code-point 9ms (cache 
+hit)
+npm http cache https://registry.npmjs.org/emoji-regex 9ms (cache hit)
+npm http cache https://registry.npmjs.org/strip-ansi 10ms (cache hit)
+npm http cache https://registry.npmjs.org/strip-ansi 11ms (cache hit)
+npm http cache https://registry.npmjs.org/ansi-styles 4ms (cache hit)
+npm http cache https://registry.npmjs.org/ansi-regex 7ms (cache hit)
+npm http cache https://registry.npmjs.org/color-convert 3ms (cache hit)
+npm http cache https://registry.npmjs.org/color-name 2ms (cache hit)
+npm verbose type range
+npm verbose stack react-icons: No matching version found for 
+react-icons@^5.11.0.
+npm verbose stack     at module.exports (C:\Program Files\nodejs\node_modules\n
+pm\node_modules\npm-pick-manifest\lib\index.js:215:23)
+npm verbose stack     at RegistryFetcher.manifest (C:\Program 
+Files\nodejs\node_modules\npm\node_modules\pacote\lib\registry.js:130:54)
+npm verbose stack     at async #fetchManifest (C:\Program Files\nodejs\node_mod
+ules\npm\node_modules\@npmcli\arborist\lib\arborist\build-ideal-tree.js:1202:20
+)
+npm verbose stack     at async #nodeFromEdge (C:\Program Files\nodejs\node_modu
+les\npm\node_modules\@npmcli\arborist\lib\arborist\build-ideal-tree.js:1040:19)
+npm verbose stack     at async #buildDepStep (C:\Program Files\nodejs\node_modu
+les\npm\node_modules\@npmcli\arborist\lib\arborist\build-ideal-tree.js:904:11)
+npm verbose stack     at async Arborist.buildIdealTree (C:\Program Files\nodejs
+\node_modules\npm\node_modules\@npmcli\arborist\lib\arborist\build-ideal-tree.j
+s:181:7)
+npm verbose stack     at async Promise.all (index 1)
+npm verbose stack     at async Arborist.reify (C:\Program Files\nodejs\node_mod
+ules\npm\node_modules\@npmcli\arborist\lib\arborist\reify.js:131:5)
+npm verbose stack     at async Install.exec (C:\Program 
+Files\nodejs\node_modules\npm\lib\commands\install.js:150:5)
+npm verbose stack     at async Npm.exec (C:\Program 
+Files\nodejs\node_modules\npm\lib\npm.js:207:9)
+npm error code ETARGET
+npm error notarget No matching version found for react-icons@^5.11.0.
+npm error notarget In most cases you or one of your dependencies are requesting
+npm error notarget a package version that doesn't exist.
+npm verbose cwd D:\webchat
+npm verbose os Windows_NT 10.0.26200
+npm verbose node v22.19.0
+npm verbose npm  v10.9.3
+npm verbose exit 1
+npm verbose code 1
+npm error A complete log of this run can be found in: C:\Users\rneel\AppData\Lo
+cal\npm-cache\_logs\2026-06-23T17_00_16_501Z-debug-0.log
